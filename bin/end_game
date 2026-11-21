@@ -8,6 +8,6 @@ rm pids/game.pid
 import -window root tmp/screenshot.png
 
 # switch focus to menu app
-wmctrl -ia $MENU_WIN_ID
+wmctrl -i -a $MENU_WIN_ID
 # kill currently running game
 kill -9 $GAME_PID
